@@ -1,0 +1,33 @@
+[
+  {
+    "title": "An Offset of 10,000 Days in the N2K Periastron Epochs: Radial Velocity Tests and Implications for Transit Predictions and Gaia Orbits",
+    "title_zh": "N2K 轨道表中近星点历元的一万天偏差：径向速度检验及历元偏差对凌日预报和 Gaia 轨道解的影响",
+    "author": "Hanxiao Zhang",
+    "date": "2027-01-01",
+    "type": "preprint",
+    "version": "1.0",
+    "doi": "10.5281/zenodo.25866773",
+    "archive": "https://doi.org/10.5281/zenodo.25866773",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "path": "papers/n2k-epoch-correction/",
+    "snapshot": "2026-12",
+    "files": {
+      "en": {
+        "html": "papers/n2k-epoch-correction/index.html",
+        "markdown": "papers/n2k-epoch-correction/paper-en.md",
+        "pdf": "papers/n2k-epoch-correction/N2K_en.pdf",
+        "latex": "papers/n2k-epoch-correction/sources/en/N2K.tex"
+      },
+      "zh": {
+        "html": "papers/n2k-epoch-correction/zh.html",
+        "markdown": "papers/n2k-epoch-correction/paper-zh.md",
+        "pdf": "papers/n2k-epoch-correction/N2K_zh.pdf",
+        "latex": "papers/n2k-epoch-correction/sources/zh/N2K.tex"
+      }
+    },
+    "catalog": "papers/n2k-epoch-correction/N2K_epoch_review.csv",
+    "guide": "papers/n2k-epoch-correction/ZENODO.md",
+    "reproduction": "papers/n2k-epoch-correction/reproduction/README.md",
+    "citation": "papers/n2k-epoch-correction/citation.bib"
+  }
+]

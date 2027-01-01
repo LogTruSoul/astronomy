@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite the Zenodo preprint when using these materials."
+title: "An Offset of 10,000 Days in the N2K Periastron Epochs: Radial Velocity Tests and Implications for Transit Predictions and Gaia Orbits"
+authors:
+  - family-names: Zhang
+    given-names: Hanxiao
+    affiliation: Westlake University
+    email: zhanghanxiao@westlake.edu.cn
+doi: 10.5281/zenodo.25866773
+version: "1.0"
+date-released: 2027-01-01
+license: CC-BY-4.0
+preferred-citation:
+  type: generic
+  title: "An Offset of 10,000 Days in the N2K Periastron Epochs: Radial Velocity Tests and Implications for Transit Predictions and Gaia Orbits"
+  authors:
+    - family-names: Zhang
+      given-names: Hanxiao
+  year: 2027
+  doi: 10.5281/zenodo.25866773
+  url: https://doi.org/10.5281/zenodo.25866773
+  notes: "Zenodo preprint, version 1.0"
