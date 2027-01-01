@@ -62,7 +62,7 @@ article img{display:block;width:100%}
 article figcaption{font:15px/1.65 "Segoe UI",Arial,sans-serif;color:var(--muted);margin:12px 0}
 .formula,article p:has(math[display=block]){display:flex;align-items:center;gap:20px;overflow:auto;padding:12px 0}
 math[display=block]{margin:auto;flex-shrink:0}
-math[display=inline]{max-width:100%;overflow-x:auto}
+math[display=inline]{overflow:visible;font-size:min(1em,5.2vw)}
 math{font-size:1em;font-family:"Cambria Math",math}
 .eqno{font-size:16px}
 .scroller,pre{max-width:100%;overflow:auto}
